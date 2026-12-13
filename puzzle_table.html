@@ -1,0 +1,248 @@
+<div class="split right">
+    <div class="room-heading">
+      <h1>Bedroom</h1>
+      <p>You're now investigating clues found in the bedroom.</p>
+      <div style="font-size: 0.95rem; color: #aaa; margin-top: 0.75rem; line-height: 1.5;">
+        <strong>Legend:</strong><br>
+        ✔️ — This clue is confirmed to be correct.<br>
+        ❌ — This clue has been completely ruled out.<br>
+        – — This clue is still unknown or uncertain.
+      </div>
+      <div style="margin-top: 1rem; text-align: right;">
+        <button onclick="resetTable()" class="action-button reset-button">Reset Table</button>
+      </div>
+    </div>
+    <div class="table-wrapper">
+      <table class="puzzle-table vertical-layout">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>Value</th>
+            <th>Person 1</th>
+            <th>Person 2</th>
+            <th>Person 3</th>
+            <th>Person 4</th>
+            <th>Person 5</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Person -->
+          <tr><td rowspan="5">Person</td><td>Holly</td>
+            <td><select data-key="Person-Holly-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Holly-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Holly-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Holly-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Holly-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Cameron</td>
+            <td><select data-key="Person-Cameron-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Cameron-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Cameron-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Cameron-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Cameron-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Julieanne</td>
+            <td><select data-key="Person-Julieanne-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Julieanne-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Julieanne-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Julieanne-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Julieanne-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Alex</td>
+            <td><select data-key="Person-Alex-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Alex-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Alex-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Alex-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Alex-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Jackie</td>
+            <td><select data-key="Person-Jackie-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Jackie-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Jackie-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Jackie-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Person-Jackie-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <!-- Cookie -->
+          <tr><td rowspan="5">Cookie</td><td>Ginger</td>
+            <td><select data-key="Cookie-Ginger-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-Ginger-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-Ginger-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-Ginger-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-Ginger-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Choc Chip</td>
+            <td><select data-key="Cookie-ChocChip-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-ChocChip-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-ChocChip-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-ChocChip-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-ChocChip-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Tiny Teddies</td>
+            <td><select data-key="Cookie-TinyTeddies-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-TinyTeddies-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-TinyTeddies-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-TinyTeddies-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-TinyTeddies-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Oreos</td>
+            <td><select data-key="Cookie-Oreos-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-Oreos-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-Oreos-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-Oreos-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-Oreos-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>100s and 1000s</td>
+            <td><select data-key="Cookie-100s1000s-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-100s1000s-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-100s1000s-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-100s1000s-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Cookie-100s1000s-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <!-- Jar -->
+            <tr><td rowspan="5">Jar</td><td>Mini</td>
+              <td><select data-key="Jar-Mini-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Mini-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Mini-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Mini-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Mini-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            </tr>
+            <tr><td>Brass</td>
+              <td><select data-key="Jar-Brass-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Brass-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Brass-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Brass-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Brass-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            </tr>
+            <tr><td>Tall</td>
+              <td><select data-key="Jar-Tall-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Tall-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Tall-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Tall-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Tall-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            </tr>
+            <tr><td>Square</td>
+              <td><select data-key="Jar-Square-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Square-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Square-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Square-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Square-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            </tr>
+            <tr><td>Round</td>
+              <td><select data-key="Jar-Round-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Round-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Round-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Round-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+              <td><select data-key="Jar-Round-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            </tr>
+          <!-- Place -->
+          <tr><td rowspan="5">Place</td><td>Lounge</td>
+            <td><select data-key="Place-Lounge-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Lounge-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Lounge-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Lounge-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Lounge-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Bedroom</td>
+            <td><select data-key="Place-Bedroom-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Bedroom-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Bedroom-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Bedroom-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Bedroom-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Kitchen</td>
+            <td><select data-key="Place-Kitchen-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Kitchen-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Kitchen-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Kitchen-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Kitchen-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Closet</td>
+            <td><select data-key="Place-Closet-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Closet-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Closet-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Closet-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Closet-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Table</td>
+            <td><select data-key="Place-Table-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Table-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Table-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Table-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Place-Table-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <!-- Milk -->
+          <tr><td rowspan="5">Milk</td><td>Vanilla</td>
+            <td><select data-key="Milk-Vanilla-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Vanilla-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Vanilla-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Vanilla-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Vanilla-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Strawberry</td>
+            <td><select data-key="Milk-Strawberry-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Strawberry-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Strawberry-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Strawberry-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Strawberry-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Banana</td>
+            <td><select data-key="Milk-Banana-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Banana-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Banana-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Banana-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Banana-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Caramel</td>
+            <td><select data-key="Milk-Caramel-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Caramel-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Caramel-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Caramel-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Caramel-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Chocolate</td>
+            <td><select data-key="Milk-Chocolate-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Chocolate-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Chocolate-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Chocolate-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Milk-Chocolate-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <!-- Brand -->
+          <tr><td rowspan="5">Brand</td><td>Coles</td>
+            <td><select data-key="Brand-Coles-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Coles-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Coles-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Coles-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Coles-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Dick Smith</td>
+            <td><select data-key="Brand-DickSmith-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-DickSmith-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-DickSmith-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-DickSmith-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-DickSmith-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Paradise</td>
+            <td><select data-key="Brand-Paradise-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Paradise-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Paradise-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Paradise-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Paradise-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>No Frills</td>
+            <td><select data-key="Brand-NoFrills-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-NoFrills-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-NoFrills-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-NoFrills-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-NoFrills-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+          <tr><td>Arnotts</td>
+            <td><select data-key="Brand-Arnotts-1"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Arnotts-2"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Arnotts-3"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Arnotts-4"><option>-</option><option>✔️</option><option>❌</option></select></td>
+            <td><select data-key="Brand-Arnotts-5"><option>-</option><option>✔️</option><option>❌</option></select></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>

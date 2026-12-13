@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kitchen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="split left" style="background-image: url('images/kitchen.png');">
+    <!-- Navigation Buttons ABOVE the clue-wrapper -->
+    <div style="position: absolute; top: 1.5rem; left: 2rem; right: 2rem; display: flex; justify-content: space-between; z-index: 10;">
+      <a href="bedroom.html" class="start-button" style="padding: 0.5rem 0.9rem; font-size: 0.85rem; display: flex; align-items: center; gap: 0.4rem;">
+        <span style="font-size: 1.2rem;">❮</span>
+        <span style="display: flex; flex-direction: column; line-height: 1.1;">
+          <span>Previous</span>
+          <span>Room</span>
+        </span>
+      </a>
+      <a href="table.html" class="start-button" style="padding: 0.5rem 0.9rem; font-size: 0.85rem; display: flex; align-items: center; gap: 0.4rem;">
+        <span style="display: flex; flex-direction: column; line-height: 1.1; text-align: right;">
+          <span>Next</span>
+          <span>Room</span>
+        </span>
+        <span style="font-size: 1.2rem;">❯</span>
+      </a>
+    </div>
+
+    <!-- Kitchen Clues -->
+    <div class="clue-wrapper" style="margin-top: 5rem;">
+      <h2 class="clue-title">👩‍🍳 Kitchen Clues</h2>
+      <div class="clue-card">🍪 The <strong>Paradise</strong> brand cookies are eaten in the <strong>kitchen.</strong></div>
+      <div class="clue-card">👩 <strong>Julieanne</strong> likes <strong>Paradise</strong> brand cookies.</div>
+      <div class="clue-card">🍪 The person who eats <strong>Tiny Teddies</strong> doesn't keep them in a <strong>round jar.</strong></div>
+      <div class="clue-card">➡️ The person who likes <strong>No Frills</strong> brand is next to the person who owns a <strong>round jar.</strong></div>
+    </div>
+
+    <!-- Back to Room Selection -->
+    <a href="page_2.html" class="start-button" style="position: absolute; bottom: 2rem; left: 2rem; display: flex; align-items: center; gap: 0.75rem; padding: 1rem 1.4rem;">
+      <span style="font-size: 1.6rem;">❮</span>
+      <span style="display: flex; flex-direction: column; line-height: 1.2;">
+        <span>Back to</span>
+        <span>Room Selection</span>
+      </span>
+    </a>
+  </div>
+
+  <div id="right-panel-placeholder"></div>
+
+  <!-- Load puzzle table -->
+  <script>
+    fetch('puzzle_table.html')
+      .then(response => response.text())
+      .then(html => {
+        document.getElementById('right-panel-placeholder').innerHTML = html;
+        loadTableState();
+        document.querySelectorAll('select[data-key]').forEach(sel => {
+          sel.addEventListener('change', saveTableState);
+        });
+      });
+  </script>
+
+  <!-- Save/load clue state and table state -->
+  <script>
+    const roomName = 'kitchen'; // Updated for this room
+
+    function saveTableState() {
+      const selects = document.querySelectorAll('select[data-key]');
+      selects.forEach(sel => {
+        localStorage.setItem(sel.dataset.key, sel.value);
+      });
+    }
+
+    function loadTableState() {
+      const selects = document.querySelectorAll('select[data-key]');
+      selects.forEach(sel => {
+        const saved = localStorage.getItem(sel.dataset.key);
+        if (saved !== null) sel.value = saved;
+      });
+    }
+
+    function saveClueStates() {
+      document.querySelectorAll('.clue-card').forEach((clue, index) => {
+        localStorage.setItem(`${roomName}-clue-${index}`, clue.classList.contains('active') ? '1' : '0');
+      });
+    }
+
+    function loadClueStates() {
+      document.querySelectorAll('.clue-card').forEach((clue, index) => {
+        if (localStorage.getItem(`${roomName}-clue-${index}`) === '1') {
+          clue.classList.add('active');
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadTableState();
+      loadClueStates();
+
+      document.querySelectorAll('select[data-key]').forEach(sel => {
+        sel.addEventListener('change', saveTableState);
+      });
+
+      document.querySelectorAll('.clue-card').forEach((clue, index) => {
+        clue.addEventListener('click', () => {
+          clue.classList.toggle('active');
+          saveClueStates();
+        });
+      });
+    });
+  </script>
+</body>
+</html>

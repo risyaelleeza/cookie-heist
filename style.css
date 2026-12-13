@@ -1,0 +1,427 @@
+/* --- PAGE 1 CSS --- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.overlay {
+  height: 100vh;
+  width: 100%;
+  background: url('images/background.jpg') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro {
+  text-align: center;
+  background: rgba(0,0,0,0.6);
+  padding: 2rem 3rem;
+  border-radius: 20px;
+}
+
+.intro h1 {
+  font-size: 3em;
+  color: #ffc107;
+}
+
+.intro span {
+  color: #fff;
+}
+
+.start-button {
+  margin-top: 1.5rem;
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  background-color: #ffc107;
+  color: #000;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.start-button:hover {
+  background-color: #e0a800;
+}
+
+/* --- INTRO PAGE CSS --- */
+.puzzle-section {
+  padding: 4rem 2rem;
+  background: url('images/background2.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.puzzle-intro {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  border-radius: 15px;
+  margin: 0 auto 3rem;
+  max-width: 700px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.suspects-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.suspect {
+  width: 100px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid #fff;
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+  padding: 0.5rem;
+  animation: float 3s ease-in-out infinite;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: bold;
+}
+
+.suspect img {
+  width: 100%;
+  height: auto;
+  border: none;
+  border-radius: 6px; 
+  margin-bottom: 0.4rem;
+}
+
+.suspect:nth-child(even) {
+  animation-delay: 1s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+  0% { filter: drop-shadow(0 0 5px gold); }
+  50% { filter: drop-shadow(0 0 20px gold); }
+  100% { filter: drop-shadow(0 0 5px gold); }
+}
+
+/* --- PAGE 2 CSS --- */
+.background-overlay {
+  height: 100%;
+  width: 100%;
+  background-image: url("images/inside.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: #fff;
+  height: 100vh;
+}
+
+.center-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.instruction-text {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  color: #fff;
+  text-shadow: 0 0 8px #000;
+}
+
+.place-buttons {
+  display: flex;
+  flex-direction: row;      /* horizontal alignment */
+  gap: 1.5rem;              /* space between buttons */
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.place-buttons button {
+  padding: 1.2rem 2.4rem;
+  font-size: 1.4rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffc107;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.float-up {
+  animation: floatUp 3s ease-in-out infinite;
+}
+
+.float-down {
+  animation: floatDown 3s ease-in-out infinite;
+}
+
+.place-buttons button:hover {
+  background-color: #e0a800;
+  transform: scale(1.05); /* grow slightly on hover */
+}
+
+@keyframes floatUp {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes floatDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+.main-heading {
+  font-size: 2.5rem;
+  color: #ffc107;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  text-shadow: 0 0 10px #000;
+}
+
+.subheading {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 2rem;
+  text-align: center;
+  text-shadow: 0 0 6px #000;
+}
+
+/* --- LOUNGE PAGE CSS --- */
+
+/* General Reset & Layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Split Page Setup */
+.split {
+  position: fixed;
+  width: 50%;
+  height: 100%;
+  top: 0;
+}
+
+/* Left side background image */
+.left {
+  left: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Right side with dark theme */
+.right {
+  right: 0;
+  background-color: #111;
+  color: #fff;
+  padding: 2rem;
+  overflow-y: auto;
+  overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+/* Room Heading Section */
+.room-heading {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #444;
+}
+
+.room-heading h1 {
+  font-size: 2.5rem;
+  color: #ffc107;
+  margin-bottom: 0.5rem;
+}
+
+.room-heading p {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.puzzle-table {
+  width: 100%;
+  min-width: 600px; 
+  border-collapse: collapse;
+  background-color: #1c1c1c;
+  font-size: 0.85rem; 
+  color: #fff;
+}
+
+.puzzle-table th,
+.puzzle-table td {
+  border: 1px solid #555;
+  padding: 0.4rem 0.5rem; 
+  text-align: center;
+  white-space: nowrap;
+}
+
+.puzzle-table thead th {
+  background-color: #333;
+  color: #ffc107;
+  font-weight: bold;
+}
+
+/* Apply left-align only to the first two cells in every row, regardless of rowspan or not */
+.puzzle-table tr > td:first-of-type,
+.puzzle-table tr > td:nth-of-type(2) {
+  text-align: left;
+  font-weight: bold;
+  background-color: #222;
+}
+
+.puzzle-table select {
+  font-size: 1rem;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+.puzzle-table td select {
+  display: block;
+  margin: 0 auto;
+}
+
+/* CLUE CONTAINER (LEFTSSIDE)*/
+.clue {
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+
+.clue-wrapper {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  width: calc(100% - 4rem); /* Ensures padding on both sides stays inside the left panel */
+  padding: 1rem;
+  backdrop-filter: blur(10px);
+  background-color: rgba(0, 0, 0, 0.45);
+  border-radius: 15px;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  max-height: 90%;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.clue-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #ffda79;
+  text-shadow: 1px 1px #000;
+}
+
+.clue-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, background-color 0.3s, color 0.3s;
+  cursor: pointer;
+}
+
+.clue-card:hover {
+  transform: scale(1.03);
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.clue-card.active {
+  background-color: rgba(76, 175, 80, 0.8); /* green */
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.clue-card strong {
+  color: #ffd95a;
+  font-weight: 600;
+}
+
+.finish-button {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.finish-button:hover {
+  background-color: #9cbc9e; /* Light green */
+}
+
+.action-button {
+  padding: 0.75rem 1.6rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reset-button {
+  background-color: #d32f2f;
+  color: white;
+  font-size: 0.8rem;       /* Smaller text */
+  padding: 0.3rem 0.8rem;  /* Smaller padding */
+  border-radius: 6px;      /* Slightly smaller corners */
+}
+
+.reset-button:hover {
+  background-color: #f89d93;
+}
